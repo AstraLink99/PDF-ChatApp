@@ -1,0 +1,22 @@
+tospecific engineering issues orproblems .
+Itseeks tounderstand whyaparticular problem exists
+byanalyzing itsrootcauses andvariables involved .
+Example : An engineer could conduct diagnostic research to 
+determine why a certain electronic component in a device is 
+malfunctioning and identify the contributing factors.
+RESEARCH METHODOLOGY & INTELLECTUAL PROPERTY RIGHTS
+Types of Research
+Hypothesis -Testing Research:
+ Hypothesis testing isastatistical method that isused inmaking a
+statistical decision using experimental data .
+ Hypothesis testing isbasically anassumption that wemake about a
+population parameter .Itevaluates two mutually exclusive statements
+about apopulation todetermine which statement isbest supported by
+thesample data
+Example : You say an average student in the class is 30 or a boy is taller than 
+a girl. All of these is an assumption that we are assuming and we need some 
+statistical way to prove these. We need some mathematical conclusion 
+whatever we are assuming is true.
+RESEARCH METHODOLOGY & INTELLECTUAL PROPERTY RIGHTS
+1.3 Motivation in Engineering Research
+Explain thevarious motivations that drive engineers to
